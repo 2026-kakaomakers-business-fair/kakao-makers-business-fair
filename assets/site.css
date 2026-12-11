@@ -121,3 +121,6 @@
 
 /* Supplied full banner artwork; preserve the complete desktop/mobile composition. */
 @media(max-width:760px){.brand .makers-logo{width:153px;height:35px}}
+
+/* Keep embedded desktop copy aligned to the centered 680px form column. */
+@media(min-width:761px){.hero-banner{width:1920px;max-width:none;height:220px;position:relative;left:50%;transform:translateX(-50%)}}
